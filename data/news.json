@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "stories": [
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
@@ -41,49 +41,67 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "stories": [
       {
-        "title": "Boy’s homemade racing cockpit turns an old Xbox controller into a working simulator",
-        "url": "https://www.motorsport.com/culture/news/kids-diy-racing-sim-made-from-a-red-lid-string-and-a-closed-laptop-hits-14-million-likes/10879671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-01T23:52:05+00:00",
-        "summary": "Modern Formula 1 drivers treat simulator gear like serious factory hardware. Max Verstappen famously runs bespoke multi-thousand-dollar direct-drive rigs…"
+        "title": "Carson Hocevar to represent United States at Race of Champions with Travis Pastrana",
+        "url": "https://www.motorsport.com/nascar-cup/news/carson-hocevar-to-represent-united-states-at-race-of-champions-with-travis-pastrana/10879973/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-03T00:09:13+00:00",
+        "summary": "Team USA will feature Travis Pastrana and Carson Hocevar at the Race of Champions in New Zealand next month. The event is set to be held in Wellington from…"
       },
       {
-        "title": "How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi",
-        "url": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-01T23:34:16+00:00",
-        "summary": "Kimi Antonelli already owns Formula 1’s youngest world championship crown and the constructors’ title trophy alongside Mercedes. On Sunday, 6 December, at Yas…"
+        "title": "Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: \"Maybe even bigger than that\"",
+        "url": "https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-02T18:25:16+00:00",
+        "summary": "Max Verstappen will make his Rolex 24 at Daytona debut in January, driving a Mercedes-AMG GT3 entry alongside co-drivers Jules Gounon and Daniel Juncadella,…"
       },
       {
-        "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
-        "url": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-01T23:24:11+00:00",
-        "summary": "McLaren left the Losail International Circuit celebrating a crucial nine-point swing in the constructors’ championship, yet team principal Andrea Stella made…"
+        "title": "Würth named title sponsor for 2027 IndyCar race at Phoenix Raceway; February Open Test set",
+        "url": "https://www.motorsport.com/indycar/news/wurth-named-title-sponsor-for-2027-indycar-race-at-phoenix-raceway-february-open-test-set/10879950/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-02T17:00:46+00:00",
+        "summary": "The Würth Group has signed on as the title sponsor for the 2027 NTT IndyCar Series race at Phoenix Raceway, officials from the company, IndyCar, and the track…"
       },
       {
-        "title": "NASCAR talks future in Brazil, possible tournament for international champions",
-        "url": "https://www.motorsport.com/nascar-cup/news/nascar-brazil-future-adam-layton/10879542/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-01T18:15:05+00:00",
-        "summary": "Adam Layton, a former UFC executive, now works as the senior vice president of NASCAR International after taking on the unique role a few months ago. The…"
+        "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
+        "url": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-02T16:57:30+00:00",
+        "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027…"
       },
       {
-        "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
-        "url": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-01T18:08:27+00:00",
-        "summary": "Williams Formula 1 driver Alex Albon has married his long-term partner, professional golfer Lily Muni He. The Thai-British driver and Muni He posted a joint…"
+        "title": "Chase Elliott's updated NAPA paint scheme revealed for 2027",
+        "url": "https://www.motorsport.com/nascar-cup/news/chase-elliotts-2027-napa-paint-scheme-revealed/10879941/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-02T16:28:57+00:00",
+        "summary": "Hendrick Motorsports have unveiled the new NAPA Auto Parts paint scheme for Chase Elliott and the No. 9 Chevrolet team ahead of the 2027 NASCAR Cup season.…"
       },
       {
-        "title": "StarCom Racing to make surprise NASCAR Cup return in 2027",
-        "url": "https://www.motorsport.com/nascar-cup/news/starcom-racing-is-returning-to-nascar-cup-competition-in-2027/10879756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-01T18:05:14+00:00",
-        "summary": "StarCom Racing will be back on the NASCAR Cup grid in 2027, announcing plans to compete part-time as an open entry with the driver or drivers yet to be…"
+        "title": "Five things to look out for at F1's Abu Dhabi GP",
+        "url": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-02T16:05:06+00:00",
+        "summary": "One of the longest seasons in Formula 1 history is finally drawing to a close this weekend with the Abu Dhabi Grand Prix acting as round 23 for 2026. That…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "stories": [
+      {
+        "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
+        "url": "https://www.wardsauto.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/876188/",
+        "date": "2026-12-02T19:25:00+00:00",
+        "summary": "Markets are betting the central bank will raise the federal funds rate by at least a half a point, in an effort to tackle inflation."
+      },
+      {
+        "title": "VinFast acquires Mercedes-Benz, Nissan joint venture plant in Mexico for $370M",
+        "url": "https://www.wardsauto.com/news/vinfast-acquires-mercedes-benz-nissan-joint-venture-plant-in-mexico-for-3/876081/",
+        "date": "2026-12-02T16:53:00+00:00",
+        "summary": "The electric vehicle maker said the acquisition of the shuttered factory is an opportunity to develop its automotive business in Mexico, paving the way for…"
+      },
+      {
+        "title": "First drive: 2027 BMW M3 prototype points to driving joy beyond power numbers",
+        "url": "https://www.wardsauto.com/news/first-drive-2027-bmw-m3-prototype-points-to-driving-joy-beyond-power-numbe/875941/",
+        "date": "2026-12-02T16:52:00+00:00",
+        "summary": "The first electric M3 will offer a broader range of capabilities than before, and some sensory touchstones."
+      },
       {
         "title": "Polestar losses grow in Q3",
         "url": "https://www.wardsauto.com/news/polestar-losses-grow-in-q3/875832/",
@@ -101,24 +119,6 @@
         "url": "https://www.wardsauto.com/news/ford-plans-to-end-vehicle-production-in-cologne-in-2028/875979/",
         "date": "2026-12-01T16:46:00+00:00",
         "summary": "The automaker said ongoing losses in Germany were related to high labor and energy costs, regulatory requirements and competition with China-subsidized brands."
-      },
-      {
-        "title": "Volkswagen’s electric ID. Polo GTI Clubsport Concept focuses on the track",
-        "url": "https://www.wardsauto.com/news/volkswagens-electric-id-polo-gti-clubsport-concept-focuses-on-the-track/875799/",
-        "date": "2026-12-01T16:42:00+00:00",
-        "summary": "The concept previews the performance potential of the automaker’s new front-wheel-drive electric platform as GTI marks 50 years."
-      },
-      {
-        "title": "Labor union continues push to replace jobs at shuttered Stellantis plant",
-        "url": "https://www.wardsauto.com/news/labor-union-continues-push-to-replace-jobs-at-shuttered-stellantis-plant/875805/",
-        "date": "2026-11-30T18:55:00+00:00",
-        "summary": "Ontario and labor interests seek to bypass climate policy if it allows them to save jobs."
-      },
-      {
-        "title": "New owner of Los Angeles Audi and VW stores sees brighter days ahead",
-        "url": "https://www.wardsauto.com/news/new-owner-of-los-angeles-audi-and-vw-stores-sees-brighter-days-ahead/875798/",
-        "date": "2026-11-30T18:10:00+00:00",
-        "summary": "Victor Oh is looking to grow on two brands he knows well — and not just in SoCal."
       }
     ]
   }
