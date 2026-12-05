@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "stories": [
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
@@ -41,49 +41,61 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "stories": [
       {
-        "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
-        "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-04T14:11:22+00:00",
-        "summary": "McLaren Formula 1 driver Lando Norris was fastest from Max Verstappen in Free Practice 2 at the Abu Dhabi Grand Prix. The two teams fighting for third in the…"
+        "title": "2026 F1 Abu Dhabi Grand Prix starting grid",
+        "url": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-05T15:26:57+00:00",
+        "summary": "Read Also: Formula 1F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to take maiden pole Formula 1F1 2026 qualifying head-to-head: Final stats after Abu…"
       },
       {
-        "title": "‘Drivers are traumatised kids’ – Toto Wolff’s theory on managing F1 racers",
-        "url": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-04T13:00:37+00:00",
-        "summary": "An awful lot has been said and written in recent weeks – too much, according to Charles Leclerc – about the internal tensions at the Ferrari Formula 1 team.…"
+        "title": "F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP",
+        "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-05T15:17:53+00:00",
+        "summary": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based…"
       },
       {
-        "title": "Ferrari reveals name for 2027 WEC Hypercar challenger",
-        "url": "https://www.motorsport.com/wec/news/ferrari-reveals-name-for-2027-wec-hypercar-challenger/10880381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-04T12:31:42+00:00",
-        "summary": "Ferrari has named the hypercar with which it will contest the 2027 World Endurance Championship as the 499 P2. The prototype, successor to the original 499P…"
+        "title": "F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to take maiden pole",
+        "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-05T15:15:45+00:00",
+        "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at Abu Dhabi's season finale.…"
       },
       {
-        "title": "Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot",
-        "url": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-04T11:35:41+00:00",
-        "summary": "Mercedes-AMG had already clinched both 2026 Formula 1 world titles weeks ago, but the Silver Arrows saved their wildest victory lap for the Yas Marina…"
+        "title": "Tony Stewart takes shot at \"pansy ass\" electric cars in unfiltered interview",
+        "url": "https://www.motorsport.com/nascar-cup/news/tony-stewart-takes-shot-at-pansy-ass-electric-cars-in-unfiltered-interview/10880705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-05T14:52:13+00:00",
+        "summary": "Tony Stewart has never been one to mince words, and he gave an unfiltered opinion Friday night at Five Flags Speedway in Pensacola, Florida. Dodge was set to…"
       },
       {
-        "title": "Michael Schumacher-linked 2004 Porsche Carrera GT heads to auction",
-        "url": "https://www.motorsport.com/culture/news/schumachers-secret-2004-porsche-carrera-gt-titled-to-willi-weber-to-dodge-ferrari-rules-heads-to-me/10880334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-04T11:04:14+00:00",
-        "summary": "In 2004, Michael Schumacher was synonymous with Maranello - winning 13 of 18 grands prix to clinch his fifth consecutive Formula 1 title in Ferrari red. Yet…"
+        "title": "Steve McQueen's photo-matched \"Le Mans\" racing suit sells for $625,000",
+        "url": "https://www.motorsport.com/culture/news/steve-mcqueens-photo-matched-le-mans-racing-suit-sells-for-625000/10880699/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-05T14:50:02+00:00",
+        "summary": "The racing suit Steve McQueen wore in the 1971 film Le Mans has sold for $625,000, making it the most successful lot of Heritage Auctions' four-day Hollywood &…"
       },
       {
-        "title": "Jorge Martin undergoes surgery after 2026 MotoGP season",
-        "url": "https://www.motorsport.com/motogp/news/jorge-martin-undergoes-surgery-after-2026-motogp-season/10880355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-04T10:58:45+00:00",
-        "summary": "Jorge Martin underwent surgery on Thursday after the conclusion of the 2026 MotoGP season to address lingering injuries to his right shoulder and right hand.…"
+        "title": "Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP",
+        "url": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-05T14:02:56+00:00",
+        "summary": "The most exclusive seats at this weekend's Abu Dhabi Grand Prix are not in a grandstand, or even on a yacht. They are in Lewis Hamilton's own suite above the…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "stories": [
+      {
+        "title": "Passenger cars gain traction in recent financing: Experian",
+        "url": "https://www.wardsauto.com/news/passenger-cars-gain-traction-in-recent-financing-experian/876376/",
+        "date": "2026-12-04T16:07:00+00:00",
+        "summary": "Consumers’ long-term shift to SUVs was bucked last quarter, as fuel and affordability concerns pushed some shoppers to smaller vehicles."
+      },
+      {
+        "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
+        "url": "https://www.wardsauto.com/news/renault-warns-eu-automakers-could-be-hurt-by-made-in-europe/876243/",
+        "date": "2026-12-04T15:50:00+00:00",
+        "summary": "The automaker said its electric vehicle sales success could be at risk due to the draft regulation’s “extremely complex text.”"
+      },
       {
         "title": "Ford recalls 700,000 Bronco Sport, Escape SUVs over exhaust leak concerns",
         "url": "https://www.wardsauto.com/news/ford-recalls-700000-bronco-sport-escape-over-exhaust-leak-concerns/876330/",
@@ -107,18 +119,6 @@
         "url": "https://www.wardsauto.com/news/amazon-autos-launches-in-uk-its-first-market-outside-us/875949/",
         "date": "2026-12-03T16:11:00+00:00",
         "summary": "The retail giant announced Hyundai as its first partner, with more partners expected before an early 2027 launch."
-      },
-      {
-        "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
-        "url": "https://www.wardsauto.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/876188/",
-        "date": "2026-12-02T19:25:00+00:00",
-        "summary": "Markets are betting the central bank will raise the federal funds rate by at least one-quarter point, in an effort to tackle inflation."
-      },
-      {
-        "title": "VinFast acquires Mercedes-Benz, Nissan joint venture plant in Mexico for $370M",
-        "url": "https://www.wardsauto.com/news/vinfast-acquires-mercedes-benz-nissan-joint-venture-plant-in-mexico-for-3/876081/",
-        "date": "2026-12-02T16:53:00+00:00",
-        "summary": "The electric vehicle maker said the acquisition of the shuttered factory is an opportunity to develop its automotive business in Mexico, paving the way for…"
       }
     ]
   }
