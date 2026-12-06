@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "stories": [
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
@@ -41,48 +41,48 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "stories": [
       {
-        "title": "2026 F1 Abu Dhabi Grand Prix starting grid",
-        "url": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-05T15:26:57+00:00",
-        "summary": "Read Also: Formula 1F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to take maiden pole Formula 1F1 2026 qualifying head-to-head: Final stats after Abu…"
+        "title": "Lando Norris investigation threatens McLaren's P3 in F1 constructors' championship",
+        "url": "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-06T15:03:52+00:00",
+        "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by…"
       },
       {
-        "title": "F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP",
-        "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-05T15:17:53+00:00",
-        "summary": "After every Formula 1 qualifying session, Motorsport.com publishes each team's qualifying record in terms of team-mate battles. This record is based…"
+        "title": "Max Verstappen dedicates emotional Abu Dhabi win to late uncle: \"I promised my family\"",
+        "url": "https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-06T14:59:24+00:00",
+        "summary": "Four-time Formula 1 champion Max Verstappen dedicated his Abu Dhabi Grand Prix victory to his late uncle, revealing he had promised his family he would win for…"
       },
       {
-        "title": "F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to take maiden pole",
-        "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-05T15:15:45+00:00",
-        "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at Abu Dhabi's season finale.…"
+        "title": "Five quick takeaways from spectacular Abu Dhabi GP",
+        "url": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-06T14:49:01+00:00",
+        "summary": "Max Verstappen sends a message to his rivals ahead of F1 2027 Max Verstappen has been in unbelievable form over the second half of the 2026 Formula 1 season –…"
       },
       {
-        "title": "Tony Stewart takes shot at \"pansy ass\" electric cars in unfiltered interview",
-        "url": "https://www.motorsport.com/nascar-cup/news/tony-stewart-takes-shot-at-pansy-ass-electric-cars-in-unfiltered-interview/10880705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-05T14:52:13+00:00",
-        "summary": "Tony Stewart has never been one to mince words, and he gave an unfiltered opinion Friday night at Five Flags Speedway in Pensacola, Florida. Dodge was set to…"
+        "title": "F1 Abu Dhabi GP: Max Verstappen beats Oscar Piastri to sensational victory",
+        "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-06T14:45:01+00:00",
+        "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim victory in Formula 1 2026’s season finale in Abu Dhabi, as McLaren beat Red Bull…"
       },
       {
-        "title": "Steve McQueen's photo-matched \"Le Mans\" racing suit sells for $625,000",
-        "url": "https://www.motorsport.com/culture/news/steve-mcqueens-photo-matched-le-mans-racing-suit-sells-for-625000/10880699/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-05T14:50:02+00:00",
-        "summary": "The racing suit Steve McQueen wore in the 1971 film Le Mans has sold for $625,000, making it the most successful lot of Heritage Auctions' four-day Hollywood &…"
+        "title": "Oliver Bearman asked to sign $1.2million Richard Mille on a yacht at Abu Dhabi GP",
+        "url": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-06T14:09:14+00:00",
+        "summary": "Most F1 drivers are used to signing caps, programmes and the odd model car. Oliver Bearman was asked to sign a watch that cost more than most houses. A clip…"
       },
       {
-        "title": "Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP",
-        "url": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-05T14:02:56+00:00",
-        "summary": "The most exclusive seats at this weekend's Abu Dhabi Grand Prix are not in a grandstand, or even on a yacht. They are in Lewis Hamilton's own suite above the…"
+        "title": "Lewis Hamilton reads out his Spotify Wrapped – but Ferrari keeps his top artist secret",
+        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-06T13:49:38+00:00",
+        "summary": "Lewis Hamilton has shared his 2026 Spotify Wrapped in a Ferrari social media video, though the team cut away before he could name his two most-played artists.…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "stories": [
       {
         "title": "Passenger cars gain traction in recent financing: Experian",
