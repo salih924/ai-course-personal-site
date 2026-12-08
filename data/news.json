@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "stories": [
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
@@ -41,49 +41,67 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "stories": [
       {
-        "title": "Manthey announces two-car Porsche 911 GT3 R lineup for 2027 IMSA Michelin Endurance Cup",
-        "url": "https://www.motorsport.com/imsa/news/manthey-announces-two-car-porsche-911-gt3-r-lineup-for-2027-imsa-michelin-endurance-cup/10881362/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-07T18:09:11+00:00",
-        "summary": "Manthey will return to the IMSA Michelin Endurance Cup in 2027 with a two-car Porsche 911 GT3 R effort, kicking off its campaign at the Rolex 24 At Daytona…"
+        "title": "Liam Lawson to drive in 2027 Race of Champions",
+        "url": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-08T18:06:16+00:00",
+        "summary": "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in…"
       },
       {
-        "title": "Hanley Motorsports adds Scott McLaughlin to Rolex 24 roster, Parker Thompson for IMSA endurance rounds",
-        "url": "https://www.motorsport.com/imsa/news/hanley-motorsports-adds-scott-mclaughlin-to-rolex-24-roster-parker-thompson-for-imsa-endurance-roun/10881344/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-07T18:01:41+00:00",
-        "summary": "Hanley Motorsports Incorporated has signed Parker Thompson and Scott McLaughlin to fill out the driver roster for its #42 BMW M4 GT3 EVO in the GTD class for…"
+        "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
+        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-08T16:54:32+00:00",
+        "summary": "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1…"
       },
       {
-        "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
-        "url": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-07T17:49:53+00:00",
-        "summary": "With three consecutive podium finishes, Oscar Piastri ended the 2026 Formula 1 season on a strong note. The closing stages of the season offer hope, although…"
+        "title": "Chevrolet reveals Corvette Z06 GT3.R EVO with targeted updates for 2027",
+        "url": "https://www.motorsport.com/imsa/news/chevrolet-reveals-corvette-z06-gt3r-evo-with-targeted-updates-for-2027/10881611/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-08T16:49:55+00:00",
+        "summary": "Chevrolet and Corvette Racing have revealed the Corvette Z06 GT3.R EVO, an updated version of the program’s GT3 racecar set to debut at the 2027 Rolex 24 At…"
       },
       {
-        "title": "McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer",
-        "url": "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-07T17:30:14+00:00",
-        "summary": "Former Formula 1 driver and F1 TV pundit Jolyon Palmer believes McLaren's handling of its two drivers in the Abu Dhabi Grand Prix denied Oscar Piastri a…"
+        "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
+        "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-08T16:45:57+00:00",
+        "summary": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime. The latest episode in their ongoing feud, repeatedly played out through the…"
       },
       {
-        "title": "Charles Leclerc plans Maranello winter move with family to help Ferrari prepare for 2027",
-        "url": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-07T17:12:17+00:00",
-        "summary": "Ferrari's Charles Leclerc revealed that he plans to temporarily move his family to Maranello during the winter break to prepare for the 2027 Formula 1 season.…"
+        "title": "JDC-Miller MotorSports confirms Sebastien Bourdais, Pietro Fittipaldi for 2027 IMSA GTP campaign",
+        "url": "https://www.motorsport.com/imsa/news/jdc-miller-motorsports-confirms-sebastien-bourdais-pietro-fittipaldi-for-2027-imsa-gtp-campaign/10881602/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-08T16:30:06+00:00",
+        "summary": "JDC-Miller MotorSports and its partner, Mustang Sampling Racing, have announced their driver lineup for the 2027 IMSA WeatherTech Championship season, which…"
       },
       {
-        "title": "Who is driving in F1's post-season Abu Dhabi test?",
-        "url": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-07T17:00:19+00:00",
-        "summary": "Formula 1 may have finished its racing for the 2026 campaign but teams and drivers remain in Abu Dhabi for the traditional post-season test. It will take place…"
+        "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
+        "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-08T15:53:12+00:00",
+        "summary": "Max Verstappen and Gianpiero Lambiase spent 11 seasons becoming Formula 1’s most recognisable pitwall partnership, and on Monday the four-time world champion…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "stories": [
+      {
+        "title": "Why one AV sensor supplier is leaning on real-world data over simulations",
+        "url": "https://www.wardsauto.com/news/why-one-av-sensor-supplier-is-leaning-on-real-world-data-over-simulations/876684/",
+        "date": "2026-12-08T17:37:00+00:00",
+        "summary": "Driverless tech learns better with a large mix of challenging road conditions, according to the boss of Empiric Earth."
+      },
+      {
+        "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+        "url": "https://www.wardsauto.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876237/",
+        "date": "2026-12-08T16:42:00+00:00",
+        "summary": "The EV fast-charging network, created as part of Volkswagen’s 2016 multi-billion dollar diesel emissions settlement, is making clear that it will keep…"
+      },
+      {
+        "title": "Tesla, SpaceX merger is off the table",
+        "url": "https://www.wardsauto.com/news/tesla-spacex-merger-is-off-the-table/876589/",
+        "date": "2026-12-07T20:05:00+00:00",
+        "summary": "In an SEC filing, the electric automaker said it was unable to reach agreement on the terms, including the valuation of a combined company."
+      },
       {
         "title": "Stellantis boss Antonio Filosa to head up ACEA",
         "url": "https://www.wardsauto.com/news/stellantis-boss-antonio-filosa-to-head-up-acea/876388/",
@@ -101,24 +119,6 @@
         "url": "https://www.wardsauto.com/news/bmw-confirms-alpina-b7-and-xb7-for-2027/876468/",
         "date": "2026-12-07T15:55:00+00:00",
         "summary": "Luxury sedan and SUV will be the first models launched under BMW ownership of the Alpina brand, with U.S. sales planned for both."
-      },
-      {
-        "title": "Passenger cars gain traction in recent financing: Experian",
-        "url": "https://www.wardsauto.com/news/passenger-cars-gain-traction-in-recent-financing-experian/876376/",
-        "date": "2026-12-04T16:07:00+00:00",
-        "summary": "Consumers’ long-term shift to SUVs was bucked last quarter, as fuel and affordability concerns pushed some shoppers to smaller vehicles."
-      },
-      {
-        "title": "Renault warns EU automakers could be hurt by ‘Made in Europe’",
-        "url": "https://www.wardsauto.com/news/renault-warns-eu-automakers-could-be-hurt-by-made-in-europe/876243/",
-        "date": "2026-12-04T15:50:00+00:00",
-        "summary": "The automaker said its electric vehicle sales success could be at risk due to the draft regulation’s “extremely complex text.”"
-      },
-      {
-        "title": "Ford recalls 700,000 Bronco Sport, Escape SUVs over exhaust leak concerns",
-        "url": "https://www.wardsauto.com/news/ford-recalls-700000-bronco-sport-escape-over-exhaust-leak-concerns/876330/",
-        "date": "2026-12-03T22:05:35+00:00",
-        "summary": "After two potentially related deaths and thousands of reports from owners, Ford has no fix yet for the issue but advises against prolonged idling."
       }
     ]
   }
