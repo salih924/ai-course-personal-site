@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "stories": [
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
@@ -41,49 +41,67 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "stories": [
       {
-        "title": "Liam Lawson to drive in 2027 Race of Champions",
-        "url": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-08T18:06:16+00:00",
-        "summary": "Liam Lawson has signed up to drive in the 2027 Race of Champions, which will take place in his home country of New Zealand at Wellington's Hnry Stadium in…"
+        "title": "Romain Grosjean reflects on IndyCar exit -- \"Time to leave the seat to someone else\"",
+        "url": "https://www.motorsport.com/indycar/news/romain-grosjean-reflects-on-indycar-exit-time-to-leave-the-seat-to-someone-else-/10881868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-09T19:36:31+00:00",
+        "summary": "Romain Grosjean has called time on his IndyCar career after the 2026 season, leaving his racing plans for 2027 unsettled as opportunities across open-wheel and…"
       },
       {
-        "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-08T16:54:32+00:00",
-        "summary": "Lewis Hamilton says he is \"going to keep speaking up\" about child hunger, days after Elon Musk branded him a \"hypocrite\" over comments he made at the Formula 1…"
+        "title": "Hendrick Motorsports adds RCR car chief to lead Corey Day's program",
+        "url": "https://www.motorsport.com/nascar-os/news/hendrick-motorsports-adds-rcr-car-chief-to-lead-corey-days-program/10881865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-09T19:02:27+00:00",
+        "summary": "Hendrick Motorsports has hired Ryan Chism to served as Corey Day's new crew chief for the 2027 NASCAR O’Reilly Series season and is adding a second star car…"
       },
       {
-        "title": "Chevrolet reveals Corvette Z06 GT3.R EVO with targeted updates for 2027",
-        "url": "https://www.motorsport.com/imsa/news/chevrolet-reveals-corvette-z06-gt3r-evo-with-targeted-updates-for-2027/10881611/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-08T16:49:55+00:00",
-        "summary": "Chevrolet and Corvette Racing have revealed the Corvette Z06 GT3.R EVO, an updated version of the program’s GT3 racecar set to debut at the 2027 Rolex 24 At…"
+        "title": "FIA sets date for McLaren's right of review on Lando Norris F1 Abu Dhabi GP penalty",
+        "url": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-09T17:24:05+00:00",
+        "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a…"
       },
       {
-        "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
-        "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-08T16:45:57+00:00",
-        "summary": "Lewis Hamilton and Helmut Marko are unlikely to become friends in this lifetime. The latest episode in their ongoing feud, repeatedly played out through the…"
+        "title": "Championship-winning crew chief Jim Pohlman joins Viking Motorsports for 2027",
+        "url": "https://www.motorsport.com/nascar-os/news/championship-winning-crew-chief-jim-pohlman-joins-viking-motorsports-for-2027/10881841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-09T16:59:45+00:00",
+        "summary": "Viking Motorsports made a big hire this week as they nabbed Jim Pohlman, a crew chief with extensive experience and even a championship, winning the 2024…"
       },
       {
-        "title": "JDC-Miller MotorSports confirms Sebastien Bourdais, Pietro Fittipaldi for 2027 IMSA GTP campaign",
-        "url": "https://www.motorsport.com/imsa/news/jdc-miller-motorsports-confirms-sebastien-bourdais-pietro-fittipaldi-for-2027-imsa-gtp-campaign/10881602/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-08T16:30:06+00:00",
-        "summary": "JDC-Miller MotorSports and its partner, Mustang Sampling Racing, have announced their driver lineup for the 2027 IMSA WeatherTech Championship season, which…"
+        "title": "Richard Childress Racing reveals 2027 NASCAR crew chief lineup",
+        "url": "https://www.motorsport.com/nascar-cup/news/richard-childress-racing-announces-2027-crew-chief-lineup/10881839/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-09T16:51:42+00:00",
+        "summary": "Richard Childress Racing's 2027 NASCAR Cup lineup will continue with Austin Dillon and Austin Hill, while their NASCAR O'Reilly Auto Parts Series program will…"
       },
       {
-        "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
-        "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-08T15:53:12+00:00",
-        "summary": "Max Verstappen and Gianpiero Lambiase spent 11 seasons becoming Formula 1’s most recognisable pitwall partnership, and on Monday the four-time world champion…"
+        "title": "What gives Fernando Alonso cause for optimism in 2027?",
+        "url": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-09T16:44:09+00:00",
+        "summary": "When Fernando Alonso stepped out of his AMR26 at the end of Formula 1's Abu Dhabi Grand Prix, having finished 16th, he showed no signs of relief or pleasure at…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "stories": [
+      {
+        "title": "Ford’s Latitude AI aims to develop hands-free driving for millions of vehicles",
+        "url": "https://www.wardsauto.com/news/fords-latitude-ai-aims-to-develop-hands-free-driving-for-millions-of-vehic/876700/",
+        "date": "2026-12-09T17:05:00+00:00",
+        "summary": "The unit was established three years ago with a team of over 600 machine learning, robotics, software and other specialists tasked with developing the…"
+      },
+      {
+        "title": "Lucid details midsize EV platform, focuses on market hurdles",
+        "url": "https://www.wardsauto.com/news/lucid-details-midsize-ev-platform-focuses-on-market-hurdles/876722/",
+        "date": "2026-12-09T16:59:00+00:00",
+        "summary": "Upcoming midsize models will take on Model Y, R2 and more. But first, Lucid needs to connect with customers."
+      },
+      {
+        "title": "Rare deal: Willis Automotive Group purchase keeps both families involved",
+        "url": "https://www.wardsauto.com/news/rare-deal-willis-automotive-group-purchase-keeps-both-families-involved/876763/",
+        "date": "2026-12-09T16:50:00+00:00",
+        "summary": "The Sewell Family of Companies has little brand or geographic overlap with the Willis portfolio, but the culture fit was uncanny."
+      },
       {
         "title": "Why one AV sensor supplier is leaning on real-world data over simulations",
         "url": "https://www.wardsauto.com/news/why-one-av-sensor-supplier-is-leaning-on-real-world-data-over-simulations/876684/",
@@ -94,31 +112,13 @@
         "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
         "url": "https://www.wardsauto.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876237/",
         "date": "2026-12-08T16:42:00+00:00",
-        "summary": "The EV fast-charging network, created as part of Volkswagen’s 2016 multi-billion dollar diesel emissions settlement, is making clear that it will keep…"
+        "summary": "The EV fast-charging network, created as part of Volkswagen’s 2016 multibillion dollar diesel emissions settlement, is making clear that it will keep expanding…"
       },
       {
         "title": "Tesla, SpaceX merger is off the table",
         "url": "https://www.wardsauto.com/news/tesla-spacex-merger-is-off-the-table/876589/",
         "date": "2026-12-07T20:05:00+00:00",
         "summary": "In an SEC filing, the electric automaker said it was unable to reach agreement on the terms, including the valuation of a combined company."
-      },
-      {
-        "title": "Stellantis boss Antonio Filosa to head up ACEA",
-        "url": "https://www.wardsauto.com/news/stellantis-boss-antonio-filosa-to-head-up-acea/876388/",
-        "date": "2026-12-07T17:40:00+00:00",
-        "summary": "The automaker’s chief succeeds Mercedes-Benz’s chairman Ola Källenius, who comes to the end of a two-year stint."
-      },
-      {
-        "title": "Canada’s FFUN Group leaps into the US market with Arizona acquisition",
-        "url": "https://www.wardsauto.com/news/canadas-ffun-group-leaps-into-the-us-market-with-arizona-acquisition/876383/",
-        "date": "2026-12-07T16:25:00+00:00",
-        "summary": "Founder and CEO Mark Loeppky told WardsAuto its off-market CDJR dealership purchase was the first step to further growth in a region where he already has close…"
-      },
-      {
-        "title": "BMW confirms Alpina B7 and XB7 for 2027",
-        "url": "https://www.wardsauto.com/news/bmw-confirms-alpina-b7-and-xb7-for-2027/876468/",
-        "date": "2026-12-07T15:55:00+00:00",
-        "summary": "Luxury sedan and SUV will be the first models launched under BMW ownership of the Alpina brand, with U.S. sales planned for both."
       }
     ]
   }
