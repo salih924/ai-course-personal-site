@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "stories": [
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
@@ -41,49 +41,67 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "stories": [
       {
-        "title": "Risk, recovery, and a new Corvette: Ollie Millroy’s comeback takes shape with IMSA test at Daytona",
-        "url": "https://www.motorsport.com/imsa/news/risk-recovery-and-a-new-corvette-ollie-millroys-comeback-takes-shape-with-imsa-test-at-daytona/10882848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-14T20:59:23+00:00",
-        "summary": "Three months after a fire-streaked crash in Shanghai nearly cost him his life, Ollie Millroy returned to the cockpit last week during the two-day IMSA…"
+        "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+        "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-16T00:40:18+00:00",
+        "summary": "Jacques Villeneuve is not pinning Ferrari’s leadership collapse solely on Fred Vasseur. Speaking on Sky Sports News after Vasseur resigned from his role as…"
       },
       {
-        "title": "RCR crew chief says they have the next Connor Zilisch on their roster",
-        "url": "https://www.motorsport.com/nascar-os/news/rcr-crew-chief-says-they-have-the-next-connor-zilisch-on-their-roster-/10882850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-14T19:55:09+00:00",
-        "summary": "Danny Stockman is really excited for the immediate future of the Richard Childress Racing O’Reilly Series program with Chandler Smith and Carson Brown taking…"
+        "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+        "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-16T00:30:16+00:00",
+        "summary": "Fred Vasseur’s sudden resignation on 14 December shook Maranello, yet Lewis Hamilton still controls how long his Ferrari chapter runs. Speaking on Sky Sports…"
       },
       {
-        "title": "New Austin Dillon crew chief: 'Lots that we need to work on'",
-        "url": "https://www.motorsport.com/nascar-cup/news/new-austin-dillon-crew-chief-lots-that-we-need-to-work-on/10882844/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-14T19:01:33+00:00",
-        "summary": "Jeff Curtis’ goals as crew chief for the Richard Childress Racing No. 3 this offseason has been stated as clearly as possible -- make Austin Dillon's cars…"
+        "title": "Bell, Gurney, Ickx and Miles headline Sebring’s Fourth “Class of 75”",
+        "url": "https://www.motorsport.com/imsa/news/bell-gurney-ickx-and-miles-headline-sebrings-fourth-class-of-75-/10883085/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-15T23:32:47+00:00",
+        "summary": "Overall race winners, class champions and endurance standouts from the 12 Hours of Sebring including Derek Bell, Dan Gurney, Jacky Ickx and Ken Miles have been…"
       },
       {
-        "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
-        "url": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-14T19:00:02+00:00",
-        "summary": "Red Bull closed its first season as a Formula 1 engine maker with a win in Abu Dhabi, yet its biggest Milton Keynes factory upgrade remains months away.…"
+        "title": "Kris Wright secures full-time NASCAR Truck ride for 2027",
+        "url": "https://www.motorsport.com/nascar-truck/news/kris-wright-secures-full-time-nascar-truck-ride-for-2027/10883070/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-15T21:07:59+00:00",
+        "summary": "Kris Wright will pilot the No. 76 Chevrolet Silverado for Freedom Racing Enterprises next year, competing full-time in the NASCAR FedEx Freight Truck Series.…"
       },
       {
-        "title": "Greg Ives details Hendrick plan for No. 25 O'Reilly Series car",
-        "url": "https://www.motorsport.com/nascar-os/news/greg-ives-details-hendrick-plan-for-no-25-oreilly-series-car-/10882841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-14T18:16:18+00:00",
-        "summary": "When the modern Hendrick Motorsports O’Reilly Series program was first conceived, it was born to give its Cup Series drivers someplace extra to race, while…"
+        "title": "Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave",
+        "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-15T19:46:11+00:00",
+        "summary": "Cadillac F1 executives Marc Hynes and Pat Symonds have both left the US outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis…"
       },
       {
-        "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
-        "url": "https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-14T18:00:04+00:00",
-        "summary": "After a punishing first year under Formula 1’s 2026 regulations, Oscar Piastri gave McLaren a timely reminder of his ceiling when it mattered most. Speaking to…"
+        "title": "Max Verstappen tests Class 1 DTM Mercedes: What is going on in Portimao?",
+        "url": "https://www.motorsport.com/dtm/news/max-verstappen-tests-class-1-mercedes-dtm-car-at-portimao/10883045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-15T18:18:06+00:00",
+        "summary": "Onlookers could barely believe their eyes on Tuesday when they spotted a Mercedes DTM prototype on track in Portimao just before 10:00 a.m. local time. Instead…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "stories": [
+      {
+        "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
+        "url": "https://www.wardsauto.com/news/stellantis-reveals-plans-to-periodically-idle-11-north-america-plants-in-q1/877322/",
+        "date": "2026-12-15T18:30:00+00:00",
+        "summary": "The shutdowns planned for early 2027 are a deliberate move to reduce excess inventory and adjust to current market conditions, the automaker said."
+      },
+      {
+        "title": "Lucid’s affordable midsize EVs: 8 ways simpler might prove better",
+        "url": "https://www.wardsauto.com/news/lucids-affordable-midsize-evs-8-ways-simpler-might-prove-better/876761/",
+        "date": "2026-12-15T17:06:00+00:00",
+        "summary": "In the EV maker’s quest for viability and economies of scale, its mantra of efficiency, range, and clever engineering is bringing better cars, not just cost-…"
+      },
+      {
+        "title": "Auto loan delinquencies to remain stable in 2027: TransUnion",
+        "url": "https://www.wardsauto.com/news/auto-loan-delinquencies-to-remain-stable-in-2027-transunion/877273/",
+        "date": "2026-12-15T16:33:00+00:00",
+        "summary": "Less than 1.5% of auto loans are more than 60 days past due, according to the credit agency."
+      },
       {
         "title": "Rivian to offer point-to-point, hands-free driving by mid-2027",
         "url": "https://www.wardsauto.com/news/rivian-to-roll-out-point-to-point-hands-free-driving-by-mid-2027/877083/",
@@ -101,24 +119,6 @@
         "url": "https://www.wardsauto.com/news/stellantis-brampton-plant-sale-reversed-as-governments-pledge-extra-money/877162/",
         "date": "2026-12-12T14:23:27+00:00",
         "summary": "A working party will have six months to develop a plan for the site, and Canada still might seek recovery for Stellantis' previous obligations."
-      },
-      {
-        "title": "Volkswagen looks to lessons from China for reviving US business",
-        "url": "https://www.wardsauto.com/news/volkswagen-looks-to-lessons-from-china-for-reviving-us-business/876754/",
-        "date": "2026-12-11T19:40:00+00:00",
-        "summary": "Electric vehicle platforms, drivetrain technology and electronic systems developed in China may reshape the automaker’s manufacturing operations and affect its…"
-      },
-      {
-        "title": "Nissan invests $1.4B in U.S.-made hybrids, next-gen SUVs",
-        "url": "https://www.wardsauto.com/news/nissan-invests-14b-in-us-made-hybrids-next-gen-suvs/877095/",
-        "date": "2026-12-11T18:10:00+00:00",
-        "summary": "The automaker said planned investments in Mississippi and Tennessee operations aim to localize more of the vehicle assembly that matters most for sales volume."
-      },
-      {
-        "title": "BMW to pay almost $24M for tariff evasion allegations",
-        "url": "https://www.wardsauto.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877114/",
-        "date": "2026-12-11T17:47:00+00:00",
-        "summary": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ."
       }
     ]
   }
