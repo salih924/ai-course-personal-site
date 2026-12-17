@@ -1,7 +1,13 @@
 {
   "stock-market": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "stories": [
+      {
+        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+        "date": "2026-12-16T22:44:02+00:00",
+        "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks."
+      },
       {
         "title": "Stocks making the biggest moves midday: Nvidia, Moderna, IonQ, Airbnb, Firefly Aerospace & more",
         "url": "https://www.cnbc.com/2026/11/06/stocks-making-the-biggest-moves-midday-nvda-mrna-ionq-abnb-fly.html",
@@ -31,64 +37,76 @@
         "url": "https://www.cnbc.com/2026/11/05/stocks-making-the-biggest-moves-premarket-shak-wen-pton-u.html",
         "date": "2026-11-05T13:17:00+00:00",
         "summary": "These are the stocks posting the largest moves in early trading."
-      },
-      {
-        "title": "Stocks making the biggest moves after hours: Coherent, AppLovin, Expedia, Qualcomm and more",
-        "url": "https://www.cnbc.com/2026/11/04/stocks-making-the-biggest-moves-after-hours-cohr-app-expe-more.html",
-        "date": "2026-11-04T22:04:55+00:00",
-        "summary": "These are the stocks posting the largest moves after hours."
       }
     ]
   },
   "motorsport": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "stories": [
       {
-        "title": "Ferrari reveals name and launch date for 2027 F1 car",
-        "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-16T17:01:03+00:00",
-        "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in…"
+        "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
+        "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-17T12:33:22+00:00",
+        "summary": "Gianpiero Lambiase has revealed that he had \"given up all hope\" of Max Verstappen winning the 2021 world championship for most of the Abu Dhabi title decider.…"
       },
       {
-        "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-        "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-16T16:53:58+00:00",
-        "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old…"
+        "title": "Will Audi’s 2027 F1 season actually be a write-off?",
+        "url": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-17T11:47:44+00:00",
+        "summary": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at…"
       },
       {
-        "title": "WRT set for Nordschleife return with BMW GT3",
-        "url": "https://www.motorsport.com/endurance/news/wrt-set-for-nordschleife-return-with-bmw/10883117/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-16T16:00:02+00:00",
-        "summary": "Team WRT is set to return to the Nordschleife for the first time since 2019. The Belgian operation plans to field a BMW M4 GT3 Evo for World Endurance…"
+        "title": "'Days of Thunder' name may not be used for Tom Cruise's NASCAR movie sequel",
+        "url": "https://www.motorsport.com/nascar-cup/news/days-of-thunder-name-may-not-be-used-for-tom-cruises-nascar-movie-sequel/10883358/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-17T11:40:03+00:00",
+        "summary": "ScreenRant published an interview with Jonathan Levine, the director of the upcoming Days of Thunder sequel, starring Tom Cruise and Anne Hathaway. However,…"
       },
       {
-        "title": "F2 champion Alex Dunne makes IndyCar move for 2027",
-        "url": "https://www.motorsport.com/indycar/news/f2-champion-alex-dunne-completes-dale-coyne-racings-2027-indycar-lineup/10883263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-16T15:12:15+00:00",
-        "summary": "Dale Coyne Racing has completed its 2027 line-up by signing Formula 2 champion Alex Dunne to drive the #18 Kingspan Honda entry for the full 18-race IndyCar…"
+        "title": "Haas announces Kokoro Sato as F1 Academy’s first Japanese driver",
+        "url": "https://www.motorsport.com/f1-academy/news/haas-announces-kokoro-sato-as-f1-academys-first-japanese-driver/10883459/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-17T11:40:00+00:00",
+        "summary": "The Haas Formula 1 team has announced that it will back Toyota-supported Kokoro Sato as its F1 Academy driver for 2027, making the 18-year-old the first driver…"
       },
       {
-        "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
-        "url": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-16T15:00:04+00:00",
-        "summary": "Lando Norris believes Mercedes is poised to continue its title winning form in the 2027 Formula 1 season, but has \"very good confidence\" in his McLaren squad…"
+        "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+        "url": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-17T11:05:28+00:00",
+        "summary": "Until Monday morning, Ferrari's annual Christmas lunch in Maranello was shaping up to be a chance to catch up with its team principal Fred Vasseur to grill him…"
       },
       {
-        "title": "What Guenther Steiner learned from his first season as a MotoGP team boss",
-        "url": "https://www.motorsport.com/motogp/news/what-guenther-steiner-learned-from-his-first-season-as-motogp-team-boss/10883112/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-16T14:00:04+00:00",
-        "summary": "After becoming a household name during his time in Formula 1 thanks to the popularity of the Netflix series Drive to Survive, Guenther Steiner has adopted a…"
+        "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
+        "url": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-17T11:02:26+00:00",
+        "summary": "Fred Vasseur’s Ferrari exit did not unfold quietly over email. Hours before Maranello confirmed his immediate resignation on Monday, 14 December, the 58-year-…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "stories": [
+      {
+        "title": "Hyundai WIA, CarbonSix team to develop physical AI in factories",
+        "url": "https://www.wardsauto.com/news/hyundai-wia-carbonsix-team-to-develop-physical-ai-in-factories/886066/",
+        "date": "2026-12-16T20:02:00+00:00",
+        "summary": "The collaborators are jointly validating how SigmaKit’s no-code technology works with robotics before deploying it on commercial production lines."
+      },
+      {
+        "title": "Volkswagen Group approves $4B Audi plant in Georgia",
+        "url": "https://www.wardsauto.com/news/volkswagen-group-approves-4b-audi-plant-in-georgia/886046/",
+        "date": "2026-12-16T18:40:00+00:00",
+        "summary": "Audi’s first U.S. production plant will have an annual production capacity of up to 200,000 vehicles and is expected to create 4,500 jobs."
+      },
+      {
+        "title": "GM restructures top executive roles",
+        "url": "https://www.wardsauto.com/news/gm-restructures-top-executive-roles/885986/",
+        "date": "2026-12-16T18:02:00+00:00",
+        "summary": "Mark Reuss will become General Motors’ vice chair, and Sterling Anderson will become the automaker’s new president, effective Jan. 11. Both will report to…"
+      },
       {
         "title": "Toyota taps chief supply chain officer for North America",
         "url": "https://www.wardsauto.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/886037/",
         "date": "2026-12-16T15:33:00+00:00",
-        "summary": "Kevin Austin will also serve in the role of chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielson in January."
+        "summary": "Kevin Austin will also serve as chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielsen in January."
       },
       {
         "title": "Stellantis reveals plans to periodically idle 11 North America plants in Q1",
@@ -101,24 +119,6 @@
         "url": "https://www.wardsauto.com/news/lucids-affordable-midsize-evs-8-ways-simpler-might-prove-better/876761/",
         "date": "2026-12-15T17:06:00+00:00",
         "summary": "In the EV maker’s quest for viability and economies of scale, its mantra of efficiency, range, and clever engineering is bringing better cars, not just cost-…"
-      },
-      {
-        "title": "Auto loan delinquencies to remain stable in 2027: TransUnion",
-        "url": "https://www.wardsauto.com/news/auto-loan-delinquencies-to-remain-stable-in-2027-transunion/877273/",
-        "date": "2026-12-15T16:33:00+00:00",
-        "summary": "Less than 1.5% of auto loans are more than 60 days past due, according to the credit agency."
-      },
-      {
-        "title": "Rivian to offer point-to-point, hands-free driving by mid-2027",
-        "url": "https://www.wardsauto.com/news/rivian-to-roll-out-point-to-point-hands-free-driving-by-mid-2027/877083/",
-        "date": "2026-12-14T17:40:00+00:00",
-        "summary": "The automaker said it would start enabling the features this week via an early access program for select drivers, as it prepares for a broader rollout."
-      },
-      {
-        "title": "How AI is helping dealers drive customer vehicle acquisition",
-        "url": "https://www.wardsauto.com/spons/how-ai-is-helping-dealers-drive-customer-vehicle-acquisition/876638/",
-        "date": "2026-12-14T10:00:00+00:00",
-        "summary": "As affordability pressures grow, the right inventory mix can help dealers meet shopper demand."
       }
     ]
   }
