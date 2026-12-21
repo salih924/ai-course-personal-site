@@ -1,6 +1,6 @@
 {
   "stock-market": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "stories": [
       {
         "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -41,49 +41,55 @@
     ]
   },
   "motorsport": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "stories": [
       {
-        "title": "Inside the engineering rooms where Ducati's MotoGP decisions are made",
-        "url": "https://www.motorsport.com/motogp/news/inside-the-engineering-rooms-where-ducatis-motogp-decisions-are-made/10883777/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-20T12:00:03+00:00",
-        "summary": "Motor racing has come a long way since teams relied on stopwatches to measure lap times. MotoGP has become increasingly sophisticated over the years, with…"
+        "title": "McLaren adopting \"humble\" approach to first WEC Hypercar season: We don't want to be \"arrogant\"",
+        "url": "https://www.motorsport.com/wec/news/mclaren-humble-approach-hypercar-debut-2027/10883728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-21T14:26:28+00:00",
+        "summary": "McLaren is keeping its expectations in check as it prepares to enter the World Endurance Championship in 2027, aware that it has a lot of catching up to do to…"
       },
       {
-        "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
-        "url": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-20T12:00:03+00:00",
-        "summary": "Fred Vasseur’s abrupt resignation from Ferrari put Maranello’s leadership under immediate scrutiny, yet former Formula 1 team principal Otmar Szafnauer…"
+        "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
+        "url": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-21T14:00:02+00:00",
+        "summary": "Few paint schemes in Formula 1 history carry more instant mythology than the bare white, fluorescent yellow, and black of Brawn GP. Born from Ross Brawn’s…"
       },
       {
-        "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
-        "url": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-20T11:27:00+00:00",
-        "summary": "Lewis Hamilton has revealed what went on behind the scenes when he flew an F-16 fighter jet with the US Air Force’s Viper Demonstration Team ahead of October’s…"
+        "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
+        "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-21T13:33:23+00:00",
+        "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell…"
       },
       {
-        "title": "The number that Gigi Dall'Igna will never forget from Ducati's historic 2026 season",
-        "url": "https://www.motorsport.com/motogp/news/the-number-that-gigi-dalligna-will-never-forget-from-ducatis-2026-season/10883722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-20T10:00:03+00:00",
-        "summary": "The 2026 MotoGP season was a special one for Ducati. Not only did it mark the centenary of the Borgo Panigale manufacturer, but it also saw the company secure…"
+        "title": "Aston Martin reveals contender for Fernando Alonso’s Dakar Rally return",
+        "url": "https://www.motorsport.com/dakar/news/aston-martin-reveals-contender-for-fernando-alonsos-dakar-rally-return/10884199/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-21T13:00:54+00:00",
+        "summary": "Aston Martin has taken the covers off the Prodrive-built Dreadnought as it prepares to make its high-profile debut at the Dakar Rally in 2027. After sharing…"
       },
       {
-        "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
-        "url": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-20T09:26:36+00:00",
-        "summary": "Ferrari CEO Benedetto Vigna, now acting as team principal following Fred Vasseur's resignation last Monday, has outlined the direction his Formula 1 squad will…"
+        "title": "Lando Norris takes on chaotic McLaren x DeWalt van challenge with No. 1 mechanic",
+        "url": "https://www.motorsport.com/culture/news/lando-norris-and-his-no-1-mechanic-get-beaten-by-19-seconds-in-a-1000-hp-trades-van-i-dont-normally/10884037/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-21T13:00:04+00:00",
+        "summary": "Put Lando Norris in a Formula 1 car, and he is a world champion. Hand him a circular saw and a stack of toolboxes, however, and two British tradespeople will…"
       },
       {
-        "title": "HRT and Christopher Mies return to Bathurst one year after kangaroo crash",
-        "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/hrt-and-christopher-mies-return-to-bathurst-one-year-after-kangaroo-crash/10883952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
-        "date": "2026-12-19T23:00:02+00:00",
-        "summary": "One year after his extremely brief, yet memorable appearance at the Bathurst 12 Hour, Christopher Mies gets a second chance at his favorite track with Ford.…"
+        "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
+        "url": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=www",
+        "date": "2026-12-21T12:28:08+00:00",
+        "summary": "Sky Sports Formula 1 lead commentator David Croft has argued that McLaren's Lando Norris drove better in 2026 than he did during his title-winning campaign in…"
       }
     ]
   },
   "automotive-industry": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "stories": [
+      {
+        "title": "Volvo sells plants in Belgium and China to Geely",
+        "url": "https://www.wardsauto.com/news/volvo-sells-plants-in-belgium-and-china-to-geely/886375/",
+        "date": "2026-12-21T13:53:00+00:00",
+        "summary": "The divestiture will help Volvo fund a new “high-volume” car amid a financial crisis."
+      },
       {
         "title": "BMW names Maximilian Missoni to head group design operations",
         "url": "https://www.wardsauto.com/news/bmw-names-maximilian-missoni-to-head-group-design-operations/886252/",
@@ -94,13 +100,13 @@
         "title": "Hyundai Motor North America CEO appointed head of global sales",
         "url": "https://www.wardsauto.com/news/hyundai-motor-north-america-ceo-appointed-head-of-global-sales/886247/",
         "date": "2026-12-18T16:02:00+00:00",
-        "summary": "Under current president and CEO Randy Parker, the automaker achieved multiple quarters of record breaking sales in the U.S. over the past two years."
+        "summary": "Under current president and CEO Randy Parker, the automaker achieved multiple quarters of record-breaking sales in the U.S. over the past two years."
       },
       {
         "title": "Audi confirms US-built off-road SUV",
         "url": "https://www.wardsauto.com/news/audi-confirms-us-built-off-road-suv/886224/",
         "date": "2026-12-18T15:40:00+00:00",
-        "summary": "New model will use Scout Motors’ body-on-frame platform and be manufactured in South Carolina beginning around 2030."
+        "summary": "The new model will use Scout Motors’ body-on-frame platform and be manufactured in South Carolina beginning around 2030."
       },
       {
         "title": "Volkswagen Group announces plans to develop own chips",
@@ -113,12 +119,6 @@
         "url": "https://www.wardsauto.com/news/faraday-future-exits-ev-business-looks-to-ai-products-instead/885978/",
         "date": "2026-12-17T15:34:00+00:00",
         "summary": "As part of a pivot to focus toward physical AI and robotics, the long beleaguered automaker has issued a “global invitation for a competitive sale” of its EVs…"
-      },
-      {
-        "title": "Hyundai WIA, CarbonSix team to develop physical AI in factories",
-        "url": "https://www.wardsauto.com/news/hyundai-wia-carbonsix-team-to-develop-physical-ai-in-factories/886066/",
-        "date": "2026-12-16T20:02:00+00:00",
-        "summary": "The collaborators are jointly validating how SigmaKit’s no-code technology works with robotics before deploying it on commercial production lines."
       }
     ]
   }
